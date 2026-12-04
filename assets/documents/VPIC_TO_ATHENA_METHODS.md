@@ -6,7 +6,7 @@ The transferred `extract_coronal_va_timing.py` uses ordinary ion velocity on the
 
 ## Athena coordinate and field mapping
 
-VPIC outflow x maps to Athena y; VPIC inflow z maps to Athena x; VPIC out-of-plane Jy maps to Athena Jz. Athena outflow velocity is `vel2` (Vy), transverse/generated field is Bx (`Bcc1`), reconnecting field is By (`Bcc2`), and density is `rho`. The displayed 2-D map uses horizontal y (outflow) and vertical x (inflow), matching the VPIC view. Native CT face fields (`Bx_left`, `By_lower`) provide the validated flux-function reconstruction.
+Native Athena coordinates use x for inflow, y for outflow, and z out of plane. For display, VPIC notation is used: displayed x=Athena y (outflow), displayed z=Athena x (inflow), and displayed y=Athena z (out of plane). Thus native `vel2` (Vy) is displayed Vx; reconnecting `Bcc2` (By) is displayed Bx; generated/transverse `Bcc1` (Bx) is displayed Bz; and reconnection current Jz is displayed Jy. These are presentation labels only; derivatives and field values retain native definitions. Native CT face fields (`Bx_left`, `By_lower`) provide the validated flux-function reconstruction.
 
 ## Right-gradient interval adaptation
 
